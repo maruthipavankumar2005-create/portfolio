@@ -15,6 +15,8 @@ import {
 import Carousel from "./Carousel";
 import staysync from "../assets/projects/Stay_Sync.jpg";
 import onlineshoping from "../assets/projects/online_shopping_app.png";
+import laundryServices from "../assets/projects/Laundry Services.jpeg";
+import intruderDetection from "../assets/projects/intruderDetection.jpg";
 // import heartDiseaseImg from "../assets/projects/Heart_Disease_Prediction2.png";
 import { FaGithub } from "react-icons/fa";
 import { motion } from "framer-motion";
@@ -22,21 +24,31 @@ import { motion } from "framer-motion";
 const projectsData = [
   {
     id: 1,
-    title: "Stay Sync",
-    description:
-      "Developed a full-stack web application, Stay Sync, to streamline hostel and PG search for students. Implemented secure login/signup with MySQL, an intuitive search system for institutions, and categorized hostel listings with detailed views. Built separate dashboards for admins and students, enabling hostel owners to manage listings and students to explore and book accommodations, with integrated email notifications for bookings.",
-    image: staysync,
-    link: "https://github.com/DurgaManohar-15/StaySync",
-  },
+    title: "Laundry Service Mobile App",
+   description:
+  "Designed a user-centered mobile application concept for a laundry service to streamline booking, pickup scheduling, and order tracking. Created detailed information architecture and user flows, followed by low-fidelity paper wireframes to define layout and navigation. Developed high-fidelity UI screens in Figma, incorporating features such as secure login, service selection, real-time chat support, and order status tracking to enhance usability and improve overall customer experience.",
 
-  {
+    image: laundryServices,
+    // link: "https://github.com/DurgaManohar-15/StaySync",
+  },
+{
+  id: 2,
+  title: "Intruder Detection System – ML & IoT",
+  description:
+    "Developed an intruder detection system using Machine Learning and IoT to enhance security monitoring. Integrated IoT sensors to detect unauthorized movement and implemented a basic ML model for activity classification. Designed a simple interface to display real-time alerts and system status. The system processes sensor data continuously and sends notifications upon detecting suspicious activity, improving security response efficiency.",
+  
+  image: intruderDetection,
+  // link: "https://github.com/your-github-link",
+},
+
+ /*  {
     id: 3,
     title: "Online Shopping App",
     description:
-      "Built a GUI-based medical app using Logistic Regression to predict heart disease risk. Enabled real-time health data input, visualized key metrics using Matplotlib, and ensured secure patient data storage with MySQL through a user-friendly Tkinter interface. ",
-    image: onlineshoping,
+  "Built an IoT-based intruder detection system integrated with a Machine Learning model to enhance real-time security monitoring. Implemented motion detection using sensors and developed a Python-based system to analyze input data and trigger alerts upon detecting unauthorized activity. Designed a basic monitoring interface to display system status and notifications, improving practical understanding of AI-driven security solutions and real-time data processing.",
+
     link: "https://github.com/DurgaManohar-15/onlineshoping",
-  },
+  }, */
  
 ];
 

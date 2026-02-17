@@ -6,6 +6,7 @@ import Sidebar from "./components/Sidebar";
 import Hero from "./components/Hero";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
+import CaseStudy from "./components/CaseStudy";
 import Certifications from "./components/Certifications";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -137,6 +138,9 @@ function App() {
           </div>
           <div id="projects">
             <Projects />
+          </div>
+          <div id="casestudy">
+            <CaseStudy />
           </div>
           <div id="certifications">
             <Certifications />

@@ -129,7 +129,7 @@ const Hero = () => {
               marginLeft: 8,
             }}
           >
-            Durga Manohar Mallelli
+            Pavan Kumar Maruthi
           </span>
         </Typography>
         <Typography
@@ -241,7 +241,7 @@ const Hero = () => {
           >
             <IconButton
               component="a"
-              href="https://github.com/DurgaManohar-15"
+              href="https://github.com/pavanmaruthi30"
               target="_blank"
               aria-label="github"
               sx={{
@@ -275,7 +275,7 @@ const Hero = () => {
           >
             <IconButton
               component="a"
-              href="https://www.linkedin.com/in/durga-manohar-mallelli-475ab6253/"
+              href="https://www.linkedin.com/in/pavankumarmaruthi/"
               target="_blank"
               aria-label="linkedin"
               sx={{

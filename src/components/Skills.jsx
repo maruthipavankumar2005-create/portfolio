@@ -4,6 +4,7 @@ import {
   Typography,
   Paper,
   LinearProgress,
+  Chip,
   useTheme,
 } from "@mui/material";
 import { motion } from "framer-motion";
@@ -16,7 +17,11 @@ import {
   FaPython,
   FaJava,
 } from "react-icons/fa";
-import { SiMysql } from "react-icons/si";
+import { FaFigma, FaMobileAlt, FaProjectDiagram } from "react-icons/fa";
+import { MdOutlineDesignServices } from "react-icons/md";
+
+import { SiMysql, SiFigma } from "react-icons/si";
+import { MdDesignServices } from "react-icons/md";
 
 const skills = [
   {
@@ -67,6 +72,52 @@ const skills = [
     color: "#181717",
     percentage: 60,
   },
+  /* {
+  name: "Figma",
+  icon: <FaFigma size="1.5em" />,
+  color: "#A259FF",
+  percentage: 80,
+},
+{
+  name: "Wireframing",
+  icon: <FaProjectDiagram size="1.5em" />,
+  color: "#6366F1",
+  percentage: 75,
+},
+{
+  name: "UI Design",
+  icon: <MdOutlineDesignServices size="1.5em" />,
+  color: "#EC4899",
+  percentage: 80,
+},
+{
+  name: "User Flow Design",
+  icon: <FaMobileAlt size="1.5em" />,
+  color: "#14B8A6",
+  percentage: 70,
+},
+{
+  name: "Prototyping",
+  icon: <FaFigma size="1.5em" />,
+  color: "#F24E1E",
+  percentage: 75,
+},
+{
+  name: "Information Architecture",
+  icon: <FaProjectDiagram size="1.5em" />,
+  color: "#0EA5E9",
+  percentage: 70,
+}, */
+
+];
+
+const designSkills = [
+  "Wireframing",
+  "User Flow Design",
+  "Mobile App UI",
+  "Prototyping (Figma)",
+  "UX Thinking",
+  "Information Architecture",
 ];
 
 const Skills = () => {
@@ -206,6 +257,63 @@ const Skills = () => {
           </motion.div>
         ))}
       </Box>
+
+      {/* Design Skills Section */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.7 }}
+        transition={{ duration: 0.6, delay: 0.3 }}
+        style={{ marginTop: 60 }}
+      >
+        <Typography variant="h3" component="h3" gutterBottom align="center" sx={{ mb: 2 }}>
+          Design Skills
+        </Typography>
+        <Typography variant="body1" align="center" sx={{ opacity: 0.8, mb: 4 }}>
+          UI/UX Design expertise and methodology
+        </Typography>
+
+        <Box
+          sx={{
+            maxWidth: 800,
+            mx: "auto",
+            display: "flex",
+            flexWrap: "wrap",
+            gap: 2,
+            justifyContent: "center",
+          }}
+        >
+          {designSkills.map((skill, idx) => (
+            <motion.div
+              key={skill}
+              initial={{ opacity: 0, scale: 0.8 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: false, amount: 0.5 }}
+              transition={{ duration: 0.4, delay: idx * 0.08 }}
+            >
+              <Chip
+                icon={<MdDesignServices/>}
+                label={skill}
+                sx={{
+                  p: 3,
+                  fontSize: "1rem",
+                  fontWeight: 600,
+                  background: (theme) =>
+                    theme.palette.mode === "light"
+                      ? "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+                      : "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+                  color: "#fff",
+                  border: "none",
+                  "& .MuiChip-icon": {
+                    color: "#fff !important",
+                    fontSize: "1.3rem",
+                  },
+                }}
+              />
+            </motion.div>
+          ))}
+        </Box>
+      </motion.div>
     </Paper>
   );
 };

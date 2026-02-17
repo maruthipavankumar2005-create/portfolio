@@ -12,7 +12,6 @@ import PictureAsPdfIcon from "@mui/icons-material/PictureAsPdf";
 import { motion } from "framer-motion";
 
 // Certificate images
-
 import microsoftai from "../assets/certificates/Microsoft_Ai_workshop.png";
 import infosysjava from "../assets/certificates/infosys_java.png";
 import infosysdsa from "../assets/certificates/infosys_dsa.png";
@@ -20,10 +19,15 @@ import hpaibeginners from "../assets/certificates/hp_ai_for_beginners.png";
 import genai from "../assets/certificates/gen_ai_simplylearn.png";
 import deldataanl from "../assets/certificates/deloitte_data_analytics_for_job_stimulation.png";
 import deljob from "../assets/certificates/deloitte_tech_job_stimulation.png";
+import profilePicture from "../assets/Profile_picture.jpeg";
 
+// New certificates from cer folder
+import smecPromptEng from "../assets/cer/SMEC  Workshop -Prompt Engineering.png";
+import infosysJavaNew from "../assets/cer/Infoysis-Programming Using Java.jpeg";
+import infosysDsaNew from "../assets/cer/Infoysis -DSA Using Java.jpeg";
+import gdgAiWorkshop from "../assets/cer/AI Workshop-GDG Dev Fest.jpeg";
 
 // Certificate PDFs
-
 import microsoftaiPdf from "../assets/certificates/Microsoft_Ai_workshop.pdf";
 import infosysjavaPdf from "../assets/certificates/infosys java.pdf";
 import infosysdsaPdf from "../assets/certificates/infosys DSA.pdf";
@@ -32,12 +36,14 @@ import genaipdf from "../assets/certificates/generativeAi.pdf";
 import deldataanlpdf from "../assets/certificates/data analysis.pdf";
 import deljobpdf from "../assets/certificates/Deloitte.pdf";
 
-
-// import githubFundamentalsPdf from "../assets/certificates/GitHub fundamentals - Administration basics and product features Part 1 of 2.pdf";
+// New certificate PDFs from cer folder
+import smecPromptEngPdf from "../assets/cer/SMEC  Workshop -Prompt Engineering.pdf";
+import infosysJavaNewPdf from "../assets/cer/Infoysis-Programming Using Java.pdf";
+import infosysDsaNewPdf from "../assets/cer/Infoysis- DSA Using Java.pdf";
+import gdgAiWorkshopPdf from "../assets/cer/AI Workshop-GDG Dev Fest.pdf";
 
 const certifications = [
-
-  {
+  /* {
     title: "Microsoft AI workshop",
     organization: "Microsoft",
     issue_date: "July 2025",
@@ -45,60 +51,74 @@ const certifications = [
     file: microsoftaiPdf,
   },
   {
-    title:
-      "Infosys -  Programming using Java",
+    title: "Infosys - Programming using Java",
     organization: "Infosys",
     issue_date: "July 2025",
     image: infosysjava,
     file: infosysjavaPdf,
   },
-   {
-    title:
-      "Infosys -  DSA using Java",
+  {
+    title: "Infosys - DSA using Java",
     organization: "Infosys",
     issue_date: "July 2025",
     image: infosysdsa,
     file: infosysdsaPdf,
   },
-     {
-    title:
-      "HP -  AI for Beginners",
+  {
+    title: "HP - AI for Beginners",
     organization: "HP",
     issue_date: "June 2025",
     image: hpaibeginners,
     file: hpaibeginnerspdf,
   },
-       {
-    title:
-      "SimplyLearn -  Gen-AI for Beginners",
+  {
+    title: "SimplyLearn - Gen-AI for Beginners",
     organization: "SimplyLearn",
     issue_date: "June 2025",
     image: genai,
     file: genaipdf,
   },
-{
-    title:
-      "Deloitte -   Technology	Job	Simulation",
+  {
+    title: "Deloitte - Technology Job Simulation",
     organization: "Deloitte",
     issue_date: "June 2025",
     image: deljob,
     file: deljobpdf,
   },
   {
-    title:
-      "Deloitte -    Data	Analytics	Job	Simulation",
+    title: "Deloitte - Data Analytics Job Simulation",
     organization: "Deloitte",
     issue_date: "June 2025",
     image: deldataanl,
     file: deldataanlpdf,
+  }, */
+  {
+    title: "SMEC Workshop - Prompt Engineering",
+    organization: "SMEC",
+    issue_date: "2025",
+    image: smecPromptEng,
+    file: smecPromptEngPdf,
   },
-    {
-    title:
-      "CS50’s Introduction to Databases with SQL! ",
-    organization: "Harward University",
-    issue_date: "Oct 2025",
-    image: deldataanl,
-    file: deldataanlpdf,
+  {
+    title: "Infosys - Programming Using Java",
+    organization: "Infosys",
+    issue_date: "2025",
+    image: infosysJavaNew,
+    file: infosysJavaNewPdf,
+  },
+  {
+    title: "Infosys - DSA Using Java",
+    organization: "Infosys",
+    issue_date: "2025",
+    image: infosysDsaNew,
+    file: infosysDsaNewPdf,
+  },
+  {
+    title: "AI Workshop - GDG Dev Fest",
+    organization: "GDG",
+    issue_date: "2025",
+    image: gdgAiWorkshop,
+    file: gdgAiWorkshopPdf,
   },
 ];
 
